@@ -22,6 +22,12 @@
     {% if page.url == "/" %}
       <h1>{{ site.title | escape }}, PhD</h1>
       <p>{{ page.excerpt | escape }}</p>
+      {% if page.opening_quote %}
+        <figure class="opening-quote">
+          <blockquote>{{ page.opening_quote.text | escape }}</blockquote>
+          <figcaption>— {{ page.opening_quote.author | escape }}</figcaption>
+        </figure>
+      {% endif %}
     {% else %}
       <a href="{{ '/' | relative_url }}">{{ site.title | escape }}, PhD</a>
     {% endif %}

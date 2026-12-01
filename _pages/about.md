@@ -2,18 +2,14 @@
 permalink: /
 title:
 excerpt: "Ph.D. in Statistics"
+opening_quote:
+  text: "Data is like garbage. You'd better know what you're going to do with it before you collect it."
+  author: "Mark Twain"
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
-
-<div class="opening-quote">
-  <p class="opening-quote__text">Data is like garbage. You'd better know what you're going to do with it before you collect it.</p>
-  <div class="opening-quote__footer">
-    <p class="opening-quote__author">— Mark Twain</p>
-  </div>
-</div>
 
 ## About Me
 
