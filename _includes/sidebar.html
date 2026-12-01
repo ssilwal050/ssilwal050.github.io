@@ -1,8 +1,7 @@
 {% include base_path %}
 
-{% if page.author_profile or layout.author_profile or page.sidebar %}
-  <div class="profile-region">
-  {% if page.author_profile or layout.author_profile %}{% include author-profile.html %}{% endif %}
+<div class="profile-region">
+  {% include author-profile.html %}
   {% if page.sidebar %}
     {% for s in page.sidebar %}
       {% if s.image %}
@@ -21,5 +20,4 @@
       {% include nav_list nav=page.sidebar.nav %}
     {% endif %}
   {% endif %}
-  </div>
-{% endif %}
+</div>

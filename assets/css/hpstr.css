@@ -128,7 +128,7 @@ blockquote { margin-inline: 0; padding-inline-start: 1.25rem; border-inline-star
 
 #main, .breadcrumbs, .page__footer > footer { width: min(100% - 2.5rem, 46rem); margin-inline: auto; }
 #main { margin-block: clamp(2rem, 6vw, 4rem) 5rem; min-width: 0; overflow-wrap: anywhere; }
-.page__title { font-size: clamp(2.35rem, 6vw, 4rem); letter-spacing: -.035em; margin: 0 0 1.5rem; }
+.page__title { font-size: clamp(1.7rem, 4vw, 2.25rem); letter-spacing: -.025em; margin: 0 0 1rem; }
 .page__hero img { display: block; width: 100%; }
 .page__hero--overlay { padding: clamp(2rem, 6vw, 5rem) 1.25rem; color: #fff; background-size: cover; background-position: center; }
 .page__hero--overlay .wrapper { max-width: 46rem; margin-inline: auto; }
@@ -143,41 +143,41 @@ blockquote { margin-inline: 0; padding-inline-start: 1.25rem; border-inline-star
   font: .85rem/1.5 var(--sans);
 }
 .author-profile > .author__avatar { grid-row: span 2; width: 3.75rem; }
-.author__avatar img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; object-position: center 30%; border-radius: 50%; }
+.author__avatar img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; object-position: center 18%; border-radius: .5rem; border: 1px solid var(--rule); padding: 3px; }
 .author__name, .author__bio { margin: 0; }
 .author__name { font-weight: 650; }
 .author__bio, .profile-links { color: var(--muted); }
 .profile-links, .page__footer .social-icons { display: flex; flex-wrap: wrap; gap: .2rem .9rem; }
-.opening-quote { margin: 0 auto; max-width: 31rem; }
+.opening-quote { margin: 0 auto; max-width: 42rem; }
 .opening-quote blockquote {
   margin: 0;
   padding: 0;
   border: 0;
-  font-size: clamp(1.05rem, 2.5vw, 1.35rem);
+  font-size: clamp(1.35rem, 3.5vw, 2.1rem);
+  font-weight: 700;
   font-style: italic;
   line-height: 1.45;
 }
 .opening-quote figcaption { margin-top: .3rem; color: inherit; font: .8rem/1.5 var(--sans); }
 
-.home-layout #about-me { font-size: clamp(2rem, 5vw, 3rem); margin: 0 0 1rem; }
-
 @media (min-width: 52rem) {
-  #main.home-layout {
+  #main:has(> .profile-region) {
     width: min(100% - 2.5rem, 62rem);
     display: grid;
     grid-template-columns: 12rem minmax(0, 46rem);
     gap: clamp(2rem, 5vw, 4rem);
     align-items: start;
   }
-  .home-layout .profile-region { margin: 0; }
-  .home-layout .author-profile {
+  .profile-region { margin: 0; }
+  .author-profile {
     grid-template-columns: minmax(0, 1fr);
     gap: .65rem;
     padding: 0;
     border: 0;
   }
-  .home-layout .author-profile > .author__avatar { grid-row: auto; width: 7rem; }
-  .home-layout .profile-links { flex-direction: column; gap: .4rem; }
+  .author-profile > .author__avatar { grid-row: auto; width: 7rem; }
+  .profile-links { flex-direction: column; gap: .4rem; }
+  .page__related { grid-column: 2; }
 }
 
 .archive__item, .pub-card, .tl-item, .news-card { padding-block: 1rem; border-bottom: 1px solid var(--rule); }
@@ -192,8 +192,16 @@ blockquote { margin-inline: 0; padding-inline-start: 1.25rem; border-inline-star
 #contact-form :is(input, textarea) { background: var(--paper); color: inherit; border: 1px solid var(--rule); padding: .4rem .6rem; }
 .btn { display: inline-block; color: var(--accent); background: transparent; border: 1px solid currentColor; padding: .45rem .75rem; text-decoration: none; cursor: pointer; }
 #contact-form button { margin-top: .7rem; }
-.page__footer { border-top: 1px solid var(--rule); color: var(--muted); font: .85rem/1.7 var(--sans); padding-block: 2rem; }
-.page__footer-follow { margin-bottom: .7rem; }
+.page__footer {
+  border-top: 1px solid var(--rule);
+  background: #dbe6f3;
+  color: #243d5b;
+  font: .78rem/1.5 var(--sans);
+  padding-block: .85rem;
+}
+html[data-theme="dark"] .page__footer { background: #22364e; color: #e0ebf8; }
+.page__footer a { color: inherit; }
+.page__footer-follow { margin-bottom: .35rem; }
 
 @media (max-width: 35rem) {
   .author-profile > .author__avatar { grid-row: auto; }
@@ -201,7 +209,7 @@ blockquote { margin-inline: 0; padding-inline-start: 1.25rem; border-inline-star
 }
 
 @media print {
-  #main.home-layout { display: block; }
+  #main:has(> .profile-region) { display: block; width: 100%; }
   .site-header, .page__footer, #contact-form { display: none; }
   #main { width: 100%; margin: 0; }
 }
