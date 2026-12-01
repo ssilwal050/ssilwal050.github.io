@@ -10,9 +10,9 @@ author_profile: true
   display: flex;
   align-items: center;
   gap: 10px;
-  background: #f4faf8;
-  border: 1px solid #c8e6d8;
-  border-left: 3px solid #1a7a6e;
+  background: var(--theme-surface);
+  border: 1px solid var(--theme-border);
+  border-left: 3px solid var(--theme-accent);
   padding: 11px 16px;
   border-radius: 0 8px 8px 0;
   margin-bottom: 2em;
@@ -20,7 +20,7 @@ author_profile: true
   color: #335566;
 }
 .pub-scholar-bar a {
-  color: #1a7a6e;
+  color: var(--theme-accent);
   font-weight: 600;
   text-decoration: none;
 }
@@ -33,8 +33,8 @@ author_profile: true
   margin-bottom: 2em;
 }
 .pub-stat {
-  background: #f4faf8;
-  border: 1px solid #d0e8f0;
+  background: var(--theme-surface);
+  border: 1px solid var(--theme-border);
   border-radius: 8px;
   padding: 12px;
   text-align: center;
@@ -56,16 +56,16 @@ author_profile: true
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #1a7a6e;
+  color: var(--theme-accent);
   margin: 2em 0 0.75em;
   padding-bottom: 6px;
-  border-bottom: 2px solid #d0e8f0;
+  border-bottom: 2px solid var(--theme-border);
 }
 
 .pub-card {
-  background: #fff;
-  border: 1px solid #d0e8f0;
-  border-left: 3px solid #1a7a6e;
+  background: var(--theme-surface);
+  border: 1px solid var(--theme-border);
+  border-left: 3px solid var(--theme-accent);
   border-radius: 0 8px 8px 0;
   padding: 14px 16px;
   margin-bottom: 12px;
@@ -104,7 +104,7 @@ author_profile: true
 }
 .pub-title a:hover {
   text-decoration: underline;
-  color: #1a7a6e;
+  color: var(--theme-accent);
 }
 .pub-authors {
   font-size: 0.8rem;
@@ -114,7 +114,7 @@ author_profile: true
 .pub-authors strong { color: #0e4d6b; }
 .pub-venue {
   font-size: 0.8rem;
-  color: #1a7a6e;
+  color: var(--theme-accent);
   font-style: italic;
   margin: 0 0 10px;
 }
@@ -136,7 +136,7 @@ author_profile: true
 .pub-link:hover { opacity: 0.75; }
 .link-doi      { color: #0e4d6b; border-color: #0e4d6b; }
 .link-pdf      { color: #c62828; border-color: #c62828; }
-.link-cite     { color: #1a7a6e; border-color: #1a7a6e; }
+.link-cite     { color: var(--theme-accent); border-color: var(--theme-accent); }
 .link-rg       { color: #b26a00; border-color: #b26a00; }
 .link-abstract { color: #557;    border-color: #c0ccd6; }
 .link-abstract:hover { background: #f0f4f8; color: #0e4d6b; opacity: 1; }

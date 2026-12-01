@@ -18,15 +18,15 @@ author_profile: true
   top: 6px;
   bottom: 6px;
   width: 2px;
-  background: linear-gradient(to bottom, #1a7a6e, #2196a0, #9fd0db);
+  background: var(--theme-border);
   border-radius: 2px;
 }
 .tl-item {
   position: relative;
   margin-bottom: 14px;
   padding: 12px 14px;
-  background: #fff;
-  border: 1px solid #d0e8f0;
+  background: var(--theme-surface);
+  border: 1px solid var(--theme-border);
   border-radius: 8px;
   transition: box-shadow 0.2s, transform 0.2s;
 }
@@ -42,9 +42,9 @@ author_profile: true
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: #1a7a6e;
-  border: 2px solid #fff;
-  box-shadow: 0 0 0 1.5px #1a7a6e;
+  background: var(--theme-accent);
+  border: 2px solid var(--theme-surface);
+  box-shadow: 0 0 0 1.5px var(--theme-accent);
 }
 .tl-header {
   display: flex;
@@ -57,7 +57,7 @@ author_profile: true
   font-size: 0.7rem;
   font-weight: 600;
   color: #fff;
-  background: linear-gradient(90deg, #0e4d6b, #1a7a6e);
+  background: var(--theme-accent-fill);
   padding: 2px 8px;
   border-radius: 20px;
   white-space: nowrap;

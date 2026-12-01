@@ -28,7 +28,7 @@ redirect_from:
   width: 3em;
   height: 2px;
   margin: 0 auto 1.1em auto;
-  background: #2f6b45;
+  background: var(--theme-accent);
 }
 .opening-quote__text {
   font-family: "Source Serif 4", Georgia, serif;
@@ -49,7 +49,7 @@ redirect_from:
   font-weight: 600;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: #2f6b45;
+  color: var(--theme-accent);
 }
 .news-highlights {
   display: grid;
@@ -62,9 +62,9 @@ redirect_from:
   align-items: flex-start;
   gap: 0.8em;
   padding: 0.9em 1em;
-  border: 1px solid #cfdcd5;
+  border: 1px solid var(--theme-border);
   border-radius: 10px;
-  background: #ffffff;
+  background: var(--theme-surface);
 }
 .news-icon {
   font-size: 1.2em;

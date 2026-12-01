@@ -529,6 +529,8 @@ html[data-theme="dark"] {
   --theme-text: #ffffff;
   --theme-muted: #bac5d2;
   --theme-link: #a9d7ff;
+  --theme-accent: #9acbb7;
+  --theme-accent-fill: #1b614b;
   --theme-border: #51555d;
   background: var(--theme-background);
   color: var(--theme-text);
@@ -609,6 +611,10 @@ html:not([data-theme="dark"]) {
   --light-text: #000;
   --light-accent: #16578e;
   --light-action: #1f634b;
+  --theme-accent: var(--light-action);
+  --theme-accent-fill: var(--light-action);
+  --theme-surface: var(--light-surface);
+  --theme-border: var(--light-border);
   --light-border: #b7d0c4;
   background-color: var(--light-background);
 }
@@ -645,6 +651,10 @@ html:not([data-theme="dark"]) .greedy-nav .visible-links a::before {
 
 html[data-theme="dark"] .greedy-nav .visible-links a::before {
   background-color: var(--theme-link);
+}
+
+#main :is(.pub-card, .pub-scholar-bar) {
+  border-inline-start-color: var(--theme-accent);
 }
 
 /* Footer */
