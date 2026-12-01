@@ -20,8 +20,6 @@
   </div>
   <div class="hpstr-feature">
     {% if page.url == "/" %}
-      <h1>{{ site.title | escape }}, PhD</h1>
-      <p>{{ page.excerpt | escape }}</p>
       {% if page.opening_quote %}
         <figure class="opening-quote">
           <blockquote>{{ page.opening_quote.text | escape }}</blockquote>

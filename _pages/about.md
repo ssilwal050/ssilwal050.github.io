@@ -1,6 +1,6 @@
 ---
 permalink: /
-title:
+title: "About Me"
 excerpt: "Ph.D. in Statistics"
 opening_quote:
   text: "Data is like garbage. You'd better know what you're going to do with it before you collect it."
@@ -11,7 +11,6 @@ redirect_from:
   - /about.html
 ---
 
-## About Me
 
 I’m a statistician with a **Ph.D. in Statistics** from Michigan Technological University, where I worked with Prof. Xiao Zhang in the Department of Mathematical Sciences.
 
