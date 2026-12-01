@@ -1,29 +1,27 @@
-<header class="masthead">
-  <div class="masthead__inner-wrap">
-    <div class="masthead__menu">
-      <details class="hpstr-menu">
-        <summary>Menu</summary>
-        <nav aria-label="Main navigation">
-          <ul>
-            {% assign current_url = page.url | replace: 'index.html', '' %}
-            {% for link in site.data.navigation.main %}
-              <li><a href="{{ link.url | relative_url }}"{% if current_url == link.url %} aria-current="page"{% endif %}>{{ link.title }}</a></li>
-            {% endfor %}
-          </ul>
-        </nav>
-      </details>
-      <button type="button" id="site-theme" class="site-theme-toggle" aria-label="Color theme" hidden>
-        <i class="fas fa-desktop" aria-hidden="true"></i>
-      </button>
-    </div>
+<header class="site-header">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="site-controls">
+    <details class="hpstr-menu">
+      <summary>Menu</summary>
+      <nav aria-label="Main navigation">
+        <ul>
+          {% assign current_url = page.url | replace: 'index.html', '' %}
+          {% for link in site.data.navigation.main %}
+            <li><a href="{{ link.url | relative_url }}"{% if current_url == link.url %} aria-current="page"{% endif %}>{{ link.title }}</a></li>
+          {% endfor %}
+        </ul>
+      </nav>
+    </details>
+    <button type="button" id="site-theme" class="site-theme-toggle" aria-label="Color theme" hidden>
+      <i class="fas fa-desktop" aria-hidden="true"></i>
+    </button>
+  </div>
+  <div class="hpstr-feature">
+    {% if page.url == "/" %}
+      <h1>{{ site.title | escape }}, PhD</h1>
+      <p>{{ page.excerpt | escape }}</p>
+    {% else %}
+      <a href="{{ '/' | relative_url }}">{{ site.title | escape }}, PhD</a>
+    {% endif %}
   </div>
 </header>
-
-<div class="hpstr-feature">
-  {% if page.url == "/" %}
-    <h1>{{ site.title | escape }}, PhD</h1>
-    <p>{{ page.excerpt | escape }}</p>
-  {% else %}
-    <a href="{{ '/' | relative_url }}">{{ site.title | escape }}, PhD</a>
-  {% endif %}
-</div>

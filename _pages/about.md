@@ -15,66 +15,6 @@ redirect_from:
   </div>
 </div>
 
-<style>
-.opening-quote {
-  margin: 0.6em auto 2.2em auto;
-  padding: 1.4em 0.5em 0 0.5em;
-  max-width: 34em;
-  text-align: center;
-}
-.opening-quote::before {
-  content: "";
-  display: block;
-  width: 3em;
-  height: 2px;
-  margin: 0 auto 1.1em auto;
-  background: var(--theme-accent);
-}
-.opening-quote__text {
-  font-family: "Source Serif 4", Georgia, serif;
-  font-style: italic;
-  font-weight: 400;
-  font-size: 1.35em;
-  line-height: 1.5;
-  color: #1f3a5f;
-  margin: 0 0 0.8em 0;
-}
-.opening-quote__footer {
-  display: flex;
-  justify-content: center;
-}
-.opening-quote__author {
-  margin: 0;
-  font-size: 0.72em;
-  font-weight: 600;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--theme-accent);
-}
-.news-highlights {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 0.9em;
-  margin-top: 1em;
-}
-.news-card {
-  display: flex;
-  align-items: flex-start;
-  gap: 0.8em;
-  padding: 0.9em 1em;
-  border: 1px solid var(--theme-border);
-  border-radius: 10px;
-  background: var(--theme-surface);
-}
-.news-icon {
-  font-size: 1.2em;
-  line-height: 1.2;
-}
-.news-text {
-  line-height: 1.6;
-}
-</style>
-
 ## About Me
 
 I’m a statistician with a **Ph.D. in Statistics** from Michigan Technological University, where I worked with Prof. Xiao Zhang in the Department of Mathematical Sciences.
