@@ -1,7 +1,7 @@
 ---
 layout: archive
 permalink: /blog/
-title: "Blog"
+title: "Writing"
 author_profile: true
 ---
 
