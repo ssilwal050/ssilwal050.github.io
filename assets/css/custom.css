@@ -546,7 +546,7 @@ html[data-theme="dark"] a:not(.btn) {
   color: var(--theme-link);
 }
 
-html[data-theme="dark"] :is(.page__footer, .greedy-nav .hidden-links, .news-card,
+html[data-theme="dark"] :is(.greedy-nav .hidden-links, .news-card,
   .publication-item, .publication-card, .news-content, .stat-item, .contact-info,
   .archive__item, .pub-card, .pub-stat, .pub-scholar-bar, .tl-item, .pub-badge,
   input, textarea, select, pre, .highlighter-rouge) {
@@ -556,7 +556,7 @@ html[data-theme="dark"] :is(.page__footer, .greedy-nav .hidden-links, .news-card
 }
 
 html[data-theme="dark"] :is(.opening-quote .opening-quote__text, .opening-quote .opening-quote__author,
-  .page__meta, .page__footer i, .author__urls i, .archive__item-title, .news-title, .news-date,
+  .page__meta, .author__urls i, .archive__item-title, .news-title, .news-date,
   .publication-title, .publication-authors, .publication-venue, .news-content p) {
   color: var(--theme-muted);
 }
@@ -571,7 +571,7 @@ html[data-theme="dark"] :is(.page__title, .page__content :is(h1, h2, h3, h4, h5,
   color: var(--theme-text);
 }
 
-html[data-theme="dark"] :is(.greedy-nav a, .author__urls a, .page__footer a) {
+html[data-theme="dark"] :is(.greedy-nav a, .author__urls a) {
   color: var(--theme-text);
 }
 
@@ -587,8 +587,8 @@ html[data-theme="dark"] .pub-badge {
 }
 
 /* Keep text readable even where a page supplies its own light-mode colors. */
-html[data-theme="dark"] :is(.masthead, #main, .page__footer),
-html[data-theme="dark"] :is(.masthead, #main, .page__footer) * {
+html[data-theme="dark"] :is(.masthead, #main),
+html[data-theme="dark"] :is(.masthead, #main) * {
   color: var(--theme-text) !important;
 }
 
@@ -604,13 +604,12 @@ html[data-theme="dark"] a:focus-visible {
 /* Light palette */
 html:not([data-theme="dark"]) {
   color-scheme: light;
-  --light-background: #faf9f5;
-  --light-surface: #fffefa;
-  --light-text: #202b33;
+  --light-background: #edf6ee;
+  --light-surface: #f8fcf8;
+  --light-text: #000;
   --light-accent: #16578e;
-  --light-action: #315c79;
-  --light-border: #d9ddd9;
-  --light-footer: #254766;
+  --light-action: #1f634b;
+  --light-border: #b7d0c4;
   background-color: var(--light-background);
 }
 
@@ -618,12 +617,6 @@ html:not([data-theme="dark"]) :is(body, .masthead, .greedy-nav) {
   background-color: var(--light-background);
   color: var(--light-text);
   border-color: var(--light-border);
-}
-
-html:not([data-theme="dark"]) .page__footer {
-  background-color: var(--light-footer);
-  color: #f3f7fb;
-  border-color: #567895;
 }
 
 html:not([data-theme="dark"]) :is(.news-card, .archive__item, .pub-card, .pub-stat,
@@ -650,30 +643,31 @@ html:not([data-theme="dark"]) .greedy-nav .visible-links a::before {
   background-color: var(--light-action);
 }
 
-html[data-theme="dark"] .page__footer {
-  background-color: #172d43;
-  border-color: #385775;
-}
-
-html:not([data-theme="dark"]) .page__footer :is(a, i) {
-  color: inherit;
-}
-
 html[data-theme="dark"] .greedy-nav .visible-links a::before {
   background-color: var(--theme-link);
 }
 
 /* Footer */
+.page__footer {
+  background-color: #d9eaf7;
+  color: #18354c;
+  border-color: #b2cbdf;
+}
+
+.page__footer :is(a, i) {
+  color: inherit;
+}
+
 .page__footer footer {
   margin-top: 0;
   padding: 1.65rem 1rem;
-  text-align: center;
+  text-align: left;
 }
 
 .page__footer-follow .social-icons {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
+  justify-content: flex-start;
   gap: 0.4rem 1rem;
   margin-bottom: 0.65rem;
 }
@@ -770,7 +764,7 @@ html[data-theme="dark"] {
   color: var(--follow-github) !important;
 }
 
-/* Keep About Me emphasis in the light palette's navy. */
+/* Keep About Me emphasis navy in light mode. */
 html:not([data-theme="dark"]) .page__content #about-me ~ p:not(#research-interests ~ p) strong {
-  color: var(--light-footer);
+  color: #153752;
 }
