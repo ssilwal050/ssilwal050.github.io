@@ -44,8 +44,9 @@ blockquote { margin-inline: 0; padding-inline-start: 1.25rem; border-inline-star
   z-index: 1;
   inset: .85rem max(1rem, calc((100% - 72rem) / 2)) auto;
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-end;
   align-items: start;
+  gap: .55rem;
 }
 .skip-link {
   position: absolute;
@@ -66,17 +67,49 @@ blockquote { margin-inline: 0; padding-inline-start: 1.25rem; border-inline-star
   color: inherit;
   cursor: pointer;
 }
+.hpstr-menu { position: relative; }
+.hpstr-menu summary {
+  display: grid;
+  place-items: center;
+  padding: 0;
+  width: 44px;
+  list-style: none;
+}
+.hpstr-menu summary::-webkit-details-marker { display: none; }
+.hpstr-menu summary:hover, .hpstr-menu[open] summary { background: #345247; }
+.menu-icon { display: grid; gap: 4px; }
+.menu-icon span {
+  width: 19px;
+  height: 2px;
+  border-radius: 1px;
+  background: currentColor;
+}
+.hpstr-menu[open] .menu-icon span:first-child { transform: translateY(6px) rotate(45deg); }
+.hpstr-menu[open] .menu-icon span:nth-child(2) { opacity: 0; }
+.hpstr-menu[open] .menu-icon span:last-child { transform: translateY(-6px) rotate(-45deg); }
 .hpstr-menu nav {
   position: absolute;
-  margin-top: .4rem;
-  min-width: 11rem;
+  inset: calc(100% + .45rem) 0 auto auto;
+  width: min(13rem, calc(100vw - 2rem));
+  max-height: calc(100dvh - 5rem);
+  overflow-y: auto;
+  border-radius: .25rem;
   background: #17251f;
   border: 1px solid #ffffff55;
   box-shadow: 0 .5rem 1.5rem #0005;
 }
 .hpstr-menu ul, .social-icons { list-style: none; padding: 0; margin: 0; }
-.hpstr-menu a { display: block; padding: .7rem .9rem; color: inherit; text-decoration: none; }
+.hpstr-menu a { display: block; min-height: 44px; padding: .75rem 1rem; color: inherit; text-decoration: none; }
 .hpstr-menu a:is(:hover, :focus-visible, [aria-current="page"]) { background: #345247; text-decoration: underline; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .menu-icon span { transition: transform .18s ease, opacity .15s ease; }
+  .hpstr-menu[open] nav { animation: menu-enter .18s ease-out; }
+}
+@keyframes menu-enter {
+  from { opacity: 0; transform: translateY(-.35rem); }
+  to { opacity: 1; transform: translateY(0); }
+}
 
 .hpstr-feature {
   display: grid;
