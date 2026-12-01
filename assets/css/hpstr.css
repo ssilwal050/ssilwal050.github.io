@@ -7,6 +7,10 @@
   --accent: #276157;
   --serif: "Source Serif 4", Georgia, serif;
   --sans: Inter, system-ui, sans-serif;
+  --icon-linkedin: #0a66c2;
+  --icon-github: #24292f;
+  --icon-scholar: #245bb3;
+  --icon-orcid: #507400;
 }
 
 html[data-theme="dark"] {
@@ -16,10 +20,22 @@ html[data-theme="dark"] {
   --muted: #c1c5ba;
   --rule: #4d554f;
   --accent: #9dd7c8;
+  --icon-linkedin: #71b7ff;
+  --icon-github: #fff;
+  --icon-scholar: #8bb8ff;
+  --icon-orcid: #a6ce39;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-body { margin: 0; background: var(--paper); color: var(--ink); font: 1.125rem/1.7 var(--serif); }
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1.125rem/1.7 var(--serif);
+}
 a { color: var(--accent); text-underline-offset: .18em; }
 a:hover { text-decoration-thickness: .12em; }
 :focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
@@ -127,7 +143,7 @@ blockquote { margin-inline: 0; padding-inline-start: 1.25rem; border-inline-star
 .hpstr-feature a:hover { text-decoration: underline; }
 
 #main, .breadcrumbs, .page__footer > footer { width: min(100% - 2.5rem, 46rem); margin-inline: auto; }
-#main { margin-block: clamp(2rem, 6vw, 4rem) 5rem; min-width: 0; overflow-wrap: anywhere; }
+#main { margin-block: clamp(2rem, 6vw, 4rem) clamp(1.5rem, 4vw, 2.5rem); min-width: 0; overflow-wrap: anywhere; }
 .page__title { font-size: clamp(1.7rem, 4vw, 2.25rem); letter-spacing: -.025em; margin: 0 0 1rem; }
 .page__hero img { display: block; width: 100%; }
 .page__hero--overlay { padding: clamp(2rem, 6vw, 5rem) 1.25rem; color: #fff; background-size: cover; background-position: center; }
@@ -147,6 +163,12 @@ blockquote { margin-inline: 0; padding-inline-start: 1.25rem; border-inline-star
 .author__name, .author__bio { margin: 0; }
 .author__name { font-weight: 650; }
 .author__bio, .profile-links { color: var(--muted); }
+.profile-links i { width: 1.25em; text-align: center; }
+.profile-links .fa-envelope { color: var(--accent); }
+.profile-links .fa-linkedin { color: var(--icon-linkedin); }
+.profile-links .fa-github { color: var(--icon-github); }
+.profile-links .fa-graduation-cap { color: var(--icon-scholar); }
+.profile-links .ai-orcid-square { color: var(--icon-orcid); }
 .profile-links, .page__footer .social-icons { display: flex; flex-wrap: wrap; gap: .2rem .9rem; }
 .opening-quote { margin: 0 auto; max-width: 42rem; }
 .opening-quote blockquote {
@@ -188,6 +210,7 @@ blockquote { margin-inline: 0; padding-inline-start: 1.25rem; border-inline-star
 .btn { display: inline-block; color: var(--accent); background: transparent; border: 1px solid currentColor; padding: .45rem .75rem; text-decoration: none; cursor: pointer; }
 #contact-form button { margin-top: .7rem; }
 .page__footer {
+  margin-block-start: auto;
   border-top: 1px solid var(--rule);
   background: #dbe6f3;
   color: #243d5b;
@@ -436,6 +459,7 @@ html[data-theme="dark"] .link-abstract:hover { color: #0e4d6b; }
 }
 
 @media print {
+  body { display: block; min-height: 0; }
   #main:has(> .profile-region) { display: block; width: 100%; }
   .site-header, .page__footer, #contact-form { display: none; }
   #main { width: 100%; margin: 0; }

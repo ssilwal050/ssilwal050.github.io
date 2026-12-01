@@ -5,10 +5,6 @@ permalink: /teaching/
 author_profile: true
 ---
 
-{% include base_path %}
-
-## Teaching Experience
-
 * **Graduate Teaching Instructor**, Michigan Technological University, Houghton, MI  
   *August 2021 – December 2023*
   * Instructor of **Undergraduate Engineering Statistics** and **Precalculus**
