@@ -23,7 +23,7 @@ Teaching is another important part of my work. At Michigan Tech, I taught Engine
 Across my research and applied work, I’m especially interested in Bayesian computation, causal inference, methods for missing data, and analysis of multivariate and longitudinal data.
 
 <div style="margin: 1.5rem 0 2rem;">
-  <a href="/shiny-apps/" class="btn btn--primary">Explore My Shiny Apps</a>
+  <a href="/myshinnyapps/" class="btn btn--primary">Explore MyShinnyApps</a>
 </div>
 
 ---
