@@ -1,6 +1,6 @@
 ---
-permalink: /shiny-apps/
-title: "My Shiny Apps"
+permalink: /myshinnyapps/
+title: "MyShinnyApps"
 excerpt: "Interactive data applications built with R Shiny."
 author_profile: true
 ---
