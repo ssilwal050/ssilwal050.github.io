@@ -1,11 +1,11 @@
 ---
 permalink: /myshinnyapps/
-title: "MyShinnyApps"
-excerpt: "Interactive data applications built with R Shiny."
+title: "MyApps"
+excerpt: "Interactive apps exploring Nepal’s geography, national indicators, and agriculture."
 author_profile: true
 ---
 
-Explore my interactive R Shiny dashboards. Each card shows the dashboard topic and a short description, then launches the live application directly.
+Explore Nepal through interactive maps, national statistics, and agricultural data.
 
 <style>
 .shiny-app-grid {
@@ -65,6 +65,11 @@ Explore my interactive R Shiny dashboards. Each card shows the dashboard topic a
   --card-accent: #b91c35;
   --card-background: #f7faff;
 }
+.krishi-atlas-card {
+  --card-primary: #236143;
+  --card-accent: #ce962e;
+  --card-background: #f6fbf6;
+}
 </style>
 
 <div class="shiny-app-grid">
@@ -81,6 +86,18 @@ Explore my interactive R Shiny dashboards. Each card shows the dashboard topic a
       target="_blank"
       rel="noopener noreferrer"
     >Launch Dashboard</a>
+  </article>
+
+  <article class="shiny-app-card krishi-atlas-card">
+    <span class="shiny-app-topic">Nepal · Agriculture</span>
+    <h2>Nepal Krishi Atlas</h2>
+    <p>Explore farming practices across Nepal and see how they vary by agroecological region.</p>
+    <a
+      href="https://nepkrishi.ai.studio/"
+      class="shiny-launch"
+      target="_blank"
+      rel="noopener noreferrer"
+    >Launch Atlas</a>
   </article>
 
 </div>
