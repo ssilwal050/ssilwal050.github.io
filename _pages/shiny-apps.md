@@ -1,11 +1,11 @@
 ---
 permalink: /myshinnyapps/
 title: "MyApps"
-excerpt: "Interactive apps exploring Nepal’s geography, national indicators, and agriculture."
+excerpt: "Interactive apps for structural equation modeling and exploring Nepal’s geography, national indicators, and agriculture."
 author_profile: true
 ---
 
-Explore Nepal through interactive maps, national statistics, and agricultural data.
+Explore Nepal’s geography and agriculture, or build and interpret a statistical model with SEM Studio.
 
 <style>
 .shiny-app-grid {
@@ -70,6 +70,11 @@ Explore Nepal through interactive maps, national statistics, and agricultural da
   --card-accent: #ce962e;
   --card-background: #f6fbf6;
 }
+.sem-studio-card {
+  --card-primary: #4147bd;
+  --card-accent: #ff9475;
+  --card-background: #f7f8ff;
+}
 </style>
 
 <div class="shiny-app-grid">
@@ -98,6 +103,18 @@ Explore Nepal through interactive maps, national statistics, and agricultural da
       target="_blank"
       rel="noopener noreferrer"
     >Launch Atlas</a>
+  </article>
+
+  <article id="sem-studio" class="shiny-app-card sem-studio-card">
+    <span class="shiny-app-topic">Statistics · Structural equation modeling</span>
+    <h2>SEM Studio</h2>
+    <p>Draw a path diagram, fit a model, and interpret the results with step-by-step guides. Try an example or use your own data.</p>
+    <a
+      href="https://ssilwal050.shinyapps.io/sem-studio/"
+      class="shiny-launch"
+      target="_blank"
+      rel="noopener noreferrer"
+    >Launch SEM Studio</a>
   </article>
 
 </div>
